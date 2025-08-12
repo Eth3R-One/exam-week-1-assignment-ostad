@@ -1,0 +1,26 @@
+{
+    "students": [
+        {
+            "name": "Sami",
+            "age": 22,
+            "address": "Dhaka",
+            "student_id": "S001",
+            "grades": {
+                "001": "A"
+            },
+            "courses": [
+                "001"
+            ]
+        }
+    ],
+    "courses": [
+        {
+            "course_name": "ICT",
+            "course_code": "001",
+            "instructor": "REFAT",
+            "students": [
+                "S001"
+            ]
+        }
+    ]
+}
